@@ -9,7 +9,6 @@ return {
       section_separators = { left = "", right = "" }, -- fat arrows between groups
       component_separators = { left = "", right = "" }, -- thin arrows inside a group
       globalstatus = true, -- one bar across all splits
-      disabled_filetypes = { statusline = { "lazy" } },
     },
     sections = {
       lualine_a = { "mode" },
